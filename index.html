@@ -1,0 +1,252 @@
+<!--
+% aj9809.github.io
+% pdflatex
+\documentclass[11pt]{article}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{hyperref}
+\title{Personal Homepage}
+\author{Akshay Jadhav}
+\date{September 2026}
+\begin{document}
+\maketitle
+...
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Akshay Jadhav — Blockchain Researcher</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9E3039">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://static.cloudflareinsights.com">
+  <link rel="canonical" href="https://aj9809.github.io/">
+  <meta name="description" content="TBU">
+  <meta property="og:title" content="Akshay Jadhav — Blockchain Researcher">
+  <meta property="og:description" content="TBU">
+  <meta property="og:image" content="https://aj9809.github.io/photos/aj9809-virza-full.jpg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="800">
+  <meta property="og:url" content="https://aj9809.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image:alt" content="Portrait of Akshay Jadhav">
+  <link rel="alternate" hreflang="en" href="https://aj9809.github.io/">
+  <link rel="alternate" hreflang="x-default" href="https://aj9809.github.io/">
+  <link rel="alternate" type="text/markdown" href="/index.md">
+  <meta name="author" content="Akshay Jadhav">
+  <link rel="author" href="https://aj9809.github.io/about">
+  <link rel="preload" as="image" href="/photos/aj9809-virza-550.webp" imagesrcset="/photos/aj9809-virza-275.webp 1x, /photos/aj9809-virza-550.webp 2x" type="image/webp" fetchpriority="high"><style>
+:root { --brand: #9E3039; --brand-tint: rgba(158, 48, 57, 0.03); --brand-fade: rgba(158, 48, 57, 0.05); --brand-highlight: rgba(158, 48, 57, 0.08); --muted: #767676; --secondary: #666; --visited: #6b3a3f; --link-underline: #cc8888; --code-bg: #f7f7f7; --code-fg: #636363; --black: #000; --sep: #ccc; --muted-underline: #aaa; }
+* { box-sizing: border-box; }
+body { font-family: Georgia, Garamond, serif; line-height: 1.6; margin: 0; display: flex; justify-content: center; padding: 2em 1em; -webkit-text-size-adjust: 100%; hanging-punctuation: first last; }
+h1 { color: var(--brand); font-size: 300%; line-height: 1.1; margin-top: 0; margin-bottom: 0.1em; }
+h2, .lang, footer { font-family: system-ui, -apple-system, sans-serif; letter-spacing: 0.5px; }
+h2 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); margin: 2.5em 0 0; font-weight: 400; }
+#main { display: grid; grid-template-columns: minmax(0, 44em) 1fr; column-gap: 3em; width: 100%; max-width: 65em; text-align: justify; hyphens: auto; hyphenate-limit-chars: 9 4 4; }
+#main > * { grid-column: 1; }
+#main article p, #main > div p { margin: 1em 0 0; }
+#main p, #main li { text-wrap: pretty; }
+#main .paper-title ~ p { margin: 0; }
+nav { margin-top: 0; margin-bottom: 1.2em; font-size: 120%; display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; }
+nav [aria-current="page"] { font-weight: bold; }
+.lang { font-size: 0.85rem; color: var(--secondary); }
+.sep { color: var(--sep); }
+.en { font-style: italic; }
+.me { font-weight: 600; }
+section:first-of-type > h2 { margin-top: calc(1rem + 0.26rem); } /* align with first <p> on index: 1rem (matching <p> margin) + half-leading diff (h2 has smaller font/line-height) */
+.paper-links { font-family: system-ui, -apple-system, sans-serif; font-size: 0.85rem; }
+.paper-title { font-weight: bold; font-size: inherit; margin: 1em 0 0; text-align: left; hyphens: manual; text-wrap: balance; }
+article:target { background-color: var(--brand-highlight); margin-left: -0.5em; margin-right: -0.5em; padding: 0.5em; border-radius: 3px; }
+.award { color: var(--brand); font-weight: bold; }
+.end-mark { float: right; color: var(--brand); font-size: 1.8em; line-height: 1; }
+a { color: var(--brand); text-decoration: none; border-bottom: dashed 1px var(--link-underline); background-color: var(--brand-tint); padding: 0 0.15em; border-radius: 2px; transition: all 0.2s ease-in-out; }
+a:hover { color: var(--black); border-bottom: solid 1px var(--black); background-color: var(--brand-fade); }
+a:visited { color: var(--visited); }
+a:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; background-color: var(--brand-highlight); border-bottom: solid 1px var(--black); }
+#main > a:has(.photo) { grid-column: 2; grid-row: 3; align-self: start; justify-self: end; margin-top: 1em; border-bottom: none; background: none; padding: 0; border-radius: 0; }
+#main > a:has(.photo):hover { border-bottom: none; background: none; }
+.photo { width: 275px; height: 275px; border-radius: 2px; }
+.lang a, .profile-links a { border-bottom: dashed 1px var(--muted-underline); }
+.lang a:hover, .profile-links a:hover { color: var(--black); border-bottom: solid 1px var(--black); }
+.lang a { color: var(--secondary); }
+footer { font-size: 0.75rem; color: var(--muted); margin-top: 2em; }
+.profile-links a { color: var(--muted); background: none; padding: 0; }
+pre { border: 1px dashed var(--brand); background-color: var(--code-bg); padding: 0.5em; overflow-x: auto; font-size: 0.9em; }
+.updated { text-transform: uppercase; letter-spacing: 1px; margin-top: 0.5em; }
+@media print {
+  a:has(.photo) { display: none; }
+  a { color: var(--black); border-bottom: none; }
+  body { padding: 0; }
+}
+@media (max-width: 68em) {
+  body { padding: 1em; }
+  #main { grid-template-columns: 1fr; max-width: 44em; text-align: left; hyphens: manual; }
+  h1 { font-size: 200%; }
+  #main > a:has(.photo) { grid-column: 1; grid-row: auto; justify-self: center; margin: .5em 0; }
+}
+  </style>
+</head>
+<body>
+  <main id="main">
+    <h1>Akshay Jadhav</h1>
+    <nav aria-label="Site navigation">
+      <span>
+        <span class="sep" aria-hidden="true">/</span>
+        <span aria-current="page">About me</span>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="/papers">Publications</a>
+        <span class="sep" aria-hidden="true">/</span>
+      </span>
+    </nav>
+    <a href="/photos/photo.jpg" aria-label="View full photograph"><picture><source srcset="/photos/aj9809-virza-275.webp 1x, /photos/aj9809-virza-550.webp 2x" type="image/webp"><img class="photo" src="/photos/aj9809-virza-550.jpg" alt="Akshay Jadhav" width="275" height="275" fetchpriority="high"></picture></a>
+    <div>
+      <span>Work in progress...</span>
+    <p>
+      I am a Software engineer and software architect with deep experience in fintech, backend platforms, event streaming, technical leadership, and team development. I have moved between startup speed and enterprise-scale systems, always with a bias toward clear design, tests that prove value, and technical decisions that keep delivery moving.
+I care about the engineering culture around the system as much as the system itself: pair programming, mentoring, recruitment, career guidance, and building teams that can reason well under pressure.
+    </p>
+    <p>
+      I co-invented <a href="http://zerocash-project.org/">Zerocash</a>
+      and co-founded <a href="https://z.cash">Zcash</a>. Both relied
+      on <a href="https://github.com/scipr-lab/libsnark"><i>libsnark</i></a>,
+      the efficient C++ library for zero-knowledge proofs, that I
+      co-authored. Cryptographic techniques from our research now
+      underpin core standards in Ethereum and secure billions of
+      dollars in digital assets. Zerocash received
+      the <a href="https://www.media.mit.edu/posts/aj9809-virza-wins-a-test-of-time-award-at-ieee-symposium-on-security-and-privacy/">IEEE
+      Test of Time Award</a> at the 2024 IEEE Symposium on Security
+      and Privacy, recognizing work that has had &ldquo;a broad and
+      lasting impact on both research and practice in computer
+      security and privacy.&rdquo;
+    </p>
+    <p>
+      At <a href="https://web.mit.edu/">MIT</a>, I was a Research
+      Scientist at the <a href="https://www.media.mit.edu/">Media
+      Lab</a> where I was part of
+      the <a href="https://dci.mit.edu/">Digital Currency
+      Initiative</a>. At DCI I built high-performance payment systems
+      and privacy-enhancing technologies for digital currencies.
+    </p>
+    <p>
+      At the Media Lab I was also part
+      of <a href="https://joi.ito.com/bio.html">Joi Ito</a>&rsquo;s
+      research group. I am proud of our work with Joi on
+      cryptocurrencies and the ethics of artificial intelligence.
+    </p>
+    <p>
+      I <a href="/photos/aj9809-virza-phd.jpg">graduated</a> with a Ph.D. in Computer Science from MIT, where I was
+      fortunate to be advised by the incomparable
+      <a href="https://people.csail.mit.edu/rivest/">Ron Rivest</a>.
+      My <a href="/phd-thesis/">Ph.D. thesis</a>, also
+      on <i>libsnark</i>, won
+      the <a href="http://web.archive.org/web/20171117213914/http://www.eecs.mit.edu/news-events/announcements/eecs-presents-awards-outstanding-phd-and-sm-theses-0">George
+      M. Sprowls Award</a> for Best MIT Ph.D. Thesis in Computer
+      Science.  Before coming to MIT I did my undergraduate work at
+      the <a href="https://www.lu.lv/en/">University of Latvia</a> under
+      the excellent guidance
+      of <a href="https://en.wikipedia.org/wiki/Andris_Ambainis">Andris Ambainis</a>.
+    </p>
+    <p>
+      The best way to reach me is:
+      <a href="mailto:akshayj9809@gmail.com">akshayj9809@gmail.com</a>.
+      <span class="end-mark" aria-hidden="true">&#9632;</span>
+    </p>
+    </div>
+    <footer>
+      <p class="profile-links">
+        Find me on: <a href="https://scholar.google.com/citations?user=gNgWmKsAAAAJ" rel="me">Google Scholar</a> <span aria-hidden="true">·</span> <a href="https://github.com/aj9809" rel="me">GitHub</a> <span aria-hidden="true">·</span> <a href="https://www.linkedin.com/in/aj9809" rel="me">LinkedIn</a>
+      </p>
+      <p class="updated">Last updated: <time datetime="2026-12">December 2026</time></p>
+    </footer>
+  </main>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://aj9809.github.io/",
+  "dateCreated": "2011-01-31T07:50:55+00:00",
+  "dateModified": "2026-09-30T13:16:47-04:00",
+  "inLanguage": "en",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://aj9809.github.io/#person",
+    "name": "Akshay Jadhav",
+    "url": "https://aj9809.github.io/",
+    "image": "https://aj9809.github.io/photos/aj9809-virza-full.jpg",
+    "description": "Cryptographer and computer scientist. Co-inventor of Zerocash, co-founder of Zcash, co-author of libsnark. IEEE Test of Time Award.",
+    "honorificPrefix": "Dr.",
+    "jobTitle": "Chief Scientist",
+    "worksFor": {
+      "@type": "Organization",
+      "@id": "https://www.radiustech.xyz/",
+      "name": "Radius",
+      "url": "https://www.radiustech.xyz/"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "@id": "https://web.mit.edu/",
+        "name": "Massachusetts Institute of Technology"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "@id": "https://www.lu.lv/",
+        "name": "University of Latvia"
+      }
+    ],
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "PhD",
+      "educationalLevel": "Doctoral",
+      "name": "Ph.D. in Computer Science",
+      "recognizedBy": {
+        "@type": "CollegeOrUniversity",
+        "@id": "https://web.mit.edu/",
+        "name": "Massachusetts Institute of Technology"
+      }
+    },
+    "knowsAbout": [
+      "Zero-knowledge proofs",
+      "Cryptocurrency",
+      "Privacy-enhancing technologies",
+      "Central bank digital currency",
+      "Blockchain",
+      "Cryptography"
+    ],
+    "award": [
+      "IEEE Test of Time Award (2024)",
+      "George M. Sprowls Award for Best MIT PhD Thesis in Computer Science"
+    ],
+    "nationality": {
+      "@type": "Country",
+      "name": "Latvia"
+    },
+    "knowsLanguage": [
+      "en",
+      "lv"
+    ],
+    "email": "mailto:akshayj9809@gmail.com",
+    "sameAs": [
+      "https://github.com/aj9809",
+      "https://www.linkedin.com/in/aj9809",
+      "https://aj9809.github.io/about"
+    ]
+  },
+  "name": "Akshay Jadhav",
+  "description": ""
+}
+  </script>
+  <script type="speculationrules">
+{"prerender": [{"source": "list", "urls": ["/", "/lv/", "/papers", "/lv/raksti", "/phd-thesis/"], "eagerness": "moderate"}]}
+  </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"70031a772c6948ad9490f508f9ac5351","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
+<!--
+\bibliographystyle{alphaurl}
+\bibliography{papers} % https://aj9809.github.io/papers.bib
+\end{document}
+-->
