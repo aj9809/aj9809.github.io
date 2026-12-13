@@ -44,7 +44,7 @@
 body { font-family: Georgia, Garamond, serif; line-height: 1.6; margin: 0; display: flex; justify-content: center; padding: 2em 1em; -webkit-text-size-adjust: 100%; hanging-punctuation: first last; }
 h1 { color: var(--brand); font-size: 300%; line-height: 1.1; margin-top: 0; margin-bottom: 0.1em; }
 h2, .lang, footer { font-family: system-ui, -apple-system, sans-serif; letter-spacing: 0.5px; }
-h2 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); margin: 2.5em 0 0; font-weight: 400; }
+h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); margin: 2.5em 0 0; font-weight: 400; }
 #main { display: grid; grid-template-columns: minmax(0, 44em) 1fr; column-gap: 3em; width: 100%; max-width: 65em; text-align: justify; hyphens: auto; hyphenate-limit-chars: 9 4 4; }
 #main > * { grid-column: 1; }
 #main article p, #main > div p { margin: 1em 0 0; }
@@ -91,116 +91,39 @@ pre { border: 1px dashed var(--brand); background-color: var(--code-bg); padding
 </head>
 <body>
   <main id="main">
-    <h1>Akshay Jadhav</h1>
+    <h1>Akshay J</h1>
     <nav aria-label="Site navigation">
-      <span>
+      <!-- <span>
         <span class="sep" aria-hidden="true">/</span>
         <span aria-current="page">About me</span>
         <span class="sep" aria-hidden="true">/</span>
         <a href="/papers">Publications</a>
         <span class="sep" aria-hidden="true">/</span>
-      </span>
+      </span> -->
     </nav>
-    
-    <a href="passport-photo.png" aria-label="View full photograph"><picture><img class="photo" src="passport-photo.png" alt="Akshay Jadhav" width="275" height="275" fetchpriority="high"></picture></a>
+    <a href="images/passport-photo.png" aria-label="View full photograph"><picture><img class="photo" src="images/passport-photo.png" alt="Akshay Jadhav" width="200" height="200" fetchpriority="high"></picture></a>
     <div>
-      <span>Work in progress...</span>
+    <h2 id="work-area-heading">Who am I?</h2>
     <p>
-      I am a computer engineer, actively conducting applied research in Decentralized Finance (DeFi) at the intersection of blockchain, economics, and social science. In addition, I collaborate with organizations/individuals looking to explore, build, or study the DeFi ecosystem.
+      I am a computer engineer, actively working in Decentralized Finance (DeFi), at the intersection of blockchain, economics, and social science.
+      <br/><br/>
+      In addition, I collaborate with organizations/individuals who want to explore, build, or study the DeFi ecosystem.
+      <br/>
+      You can write to me at <a href="mailto:akshayj9809@gmail.com">akshayj9809@gmail.com</a> or<br/>
+      connect with me via topmate: <a href="https://topmate.io/aj9809" rel="me">https://topmate.io/aj9809</a>
     </p>
+   </div>
+   <div>
+    <section aria-labelledby="work-area-heading">
+      <h2 id="work-area-heading">Where do I work?</h2>
+      <p>Blockchain, Decentralized Finance, Economics, and Social Sciences.</p>
+      <p style="opacity: 0.5;">My expertise follows the same respective order.</p>
+      <img src="images/my-work-area.png" alt="My work area" width="900" height="600">
+    </section>
     </div>
     <footer>
-      <p class="profile-links">
-        Find me on: <a href="https://scholar.google.com/citations?user=gNgWmKsAAAAJ" rel="me">Google Scholar</a> <span aria-hidden="true">·</span> <a href="https://github.com/aj9809" rel="me">GitHub</a> <span aria-hidden="true">·</span> <a href="https://www.linkedin.com/in/aj9809" rel="me">LinkedIn</a>
-      </p>
       <p class="updated">Last updated: <time datetime="2026-12">December 2026</time></p>
     </footer>
   </main>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "url": "https://aj9809.github.io/",
-  "dateCreated": "2011-01-31T07:50:55+00:00",
-  "dateModified": "2026-09-30T13:16:47-04:00",
-  "inLanguage": "en",
-  "mainEntity": {
-    "@type": "Person",
-    "@id": "https://aj9809.github.io/#person",
-    "name": "Akshay Jadhav",
-    "url": "https://aj9809.github.io/",
-    "image": "https://aj9809.github.io/photos/aj9809-virza-full.jpg",
-    "description": "Cryptographer and computer scientist. Co-inventor of Zerocash, co-founder of Zcash, co-author of libsnark. IEEE Test of Time Award.",
-    "honorificPrefix": "Dr.",
-    "jobTitle": "Chief Scientist",
-    "worksFor": {
-      "@type": "Organization",
-      "@id": "https://www.radiustech.xyz/",
-      "name": "Radius",
-      "url": "https://www.radiustech.xyz/"
-    },
-    "alumniOf": [
-      {
-        "@type": "CollegeOrUniversity",
-        "@id": "https://web.mit.edu/",
-        "name": "Massachusetts Institute of Technology"
-      },
-      {
-        "@type": "CollegeOrUniversity",
-        "@id": "https://www.lu.lv/",
-        "name": "University of Latvia"
-      }
-    ],
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "credentialCategory": "PhD",
-      "educationalLevel": "Doctoral",
-      "name": "Ph.D. in Computer Science",
-      "recognizedBy": {
-        "@type": "CollegeOrUniversity",
-        "@id": "https://web.mit.edu/",
-        "name": "Massachusetts Institute of Technology"
-      }
-    },
-    "knowsAbout": [
-      "Zero-knowledge proofs",
-      "Cryptocurrency",
-      "Privacy-enhancing technologies",
-      "Central bank digital currency",
-      "Blockchain",
-      "Cryptography"
-    ],
-    "award": [
-      "IEEE Test of Time Award (2024)",
-      "George M. Sprowls Award for Best MIT PhD Thesis in Computer Science"
-    ],
-    "nationality": {
-      "@type": "Country",
-      "name": "Latvia"
-    },
-    "knowsLanguage": [
-      "en",
-      "lv"
-    ],
-    "email": "mailto:akshayj9809@gmail.com",
-    "sameAs": [
-      "https://github.com/aj9809",
-      "https://www.linkedin.com/in/aj9809",
-      "https://aj9809.github.io/about"
-    ]
-  },
-  "name": "Akshay Jadhav",
-  "description": ""
-}
-  </script>
-  <script type="speculationrules">
-{"prerender": [{"source": "list", "urls": ["/", "/lv/", "/papers", "/lv/raksti", "/phd-thesis/"], "eagerness": "moderate"}]}
-  </script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"70031a772c6948ad9490f508f9ac5351","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
-<!--
-\bibliographystyle{alphaurl}
-\bibliography{papers} % https://aj9809.github.io/papers.bib
-\end{document}
--->
